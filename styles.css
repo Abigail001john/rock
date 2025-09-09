@@ -1,0 +1,32 @@
+        body {
+            background-color: aliceblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .rock {
+            background-color: lightgray;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .paper {
+            background-color: lightblue;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .scissors {
+            background-color: lightgreen;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        } 
+
+        button:hover {
+            opacity: 0.8;
+            transition: 0.3s;
+        } 
